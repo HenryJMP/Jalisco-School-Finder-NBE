@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jalisco School Finder</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <main class="container">
+        <h1>Jalisco School Finder</h1>
+
+        <section class="filters" aria-label="Filters">
+            <input type="text" id="school-name" name="school-name" placeholder="Search by name (e.g. 'Zap')" />
+            
+            <select id="municipality" name="municipality">
+                <option value="">All municipalities</option>
+            </select>
+            
+            <select id="education-level" name="education-level">
+                <option value="">All levels</option>
+            </select>
+            
+            <button id="search-button" type="button">Search</button>
+        </section>
+
+        <section aria-label="Results">
+            <div id="results-container"></div>
+        </section>
+    </main>
+
+    <script src="data.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
